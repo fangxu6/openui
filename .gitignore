@@ -71,3 +71,6 @@ packages/openui-cli/src/templates/
 /.build/
 /.swiftpm/
 /Package.resolved
+
+# Local tool config
+.unipi/

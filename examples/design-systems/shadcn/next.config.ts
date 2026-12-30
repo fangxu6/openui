@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   experimental: {
     turbopackMinify: false,
   },
+  // 开发期允许通过局域网 IP 访问 HMR/静态资源，否则页面会卡在启动骨架。
+  allowedDevOrigins: ["172.18.42.156"],
 };
 
 export default nextConfig;

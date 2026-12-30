@@ -19,8 +19,8 @@ export async function POST(req: Request) {
   }
 
   const client = new OpenAI({
-    baseURL: "https://api.thesys.dev/v1",
-    apiKey: requiredEnv("THESYS_API_KEY"),
+    baseURL: process.env.OPENUI_BASE_URL ?? "https://api.site/v1",
+    apiKey: requiredEnv("OPENUI_API_KEY"),
   });
 
   // Resolves on the first chunk, or with the error if the run fails before any output,

@@ -4,4 +4,4 @@ export function requiredEnv(name: string): string {
   return value;
 }
 
-export const DEFAULT_MODEL = "google/gemini-3.6-flash-free";
+export const DEFAULT_MODEL = process.env.OPENUI_MODEL?.trim() || "deepseek-flash";
